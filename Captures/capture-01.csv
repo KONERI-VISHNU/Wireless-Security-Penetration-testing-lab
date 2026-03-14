@@ -1,0 +1,9 @@
+
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+AC:15:A2:A8:11:94, 2026-03-01 04:30:32, 2026-03-01 04:31:20,  6, 130, WPA2, CCMP, PSK, -87,       77,      167,   0.  0.  0.  0,   6, Vishnu, 
+
+Station MAC, First time seen, Last time seen, Power, # packets, BSSID, Probed ESSIDs
+2A:D6:43:FD:FE:2C, 2026-03-01 04:30:32, 2026-03-01 04:31:19, -32,      136, AC:15:A2:A8:11:94,Vishnu
+F8:89:D2:9C:A1:07, 2026-03-01 04:30:36, 2026-03-01 04:31:20, -24,      180, AC:15:A2:A8:11:94,Vishnu
+F6:7F:A4:31:C4:B3, 2026-03-01 04:30:39, 2026-03-01 04:31:19, -58,      107, AC:15:A2:A8:11:94,Vishnu
+
